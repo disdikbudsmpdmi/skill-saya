@@ -1,0 +1,11 @@
+{
+  "name": "skill-saya",
+  "owner": { "name": "Pemilik Skill" },
+  "plugins": [
+    {
+      "name": "skill-saya",
+      "source": "./plugins/skill-saya",
+      "description": "Kumpulan skill Webapp Builder: Firebase, Supabase, Google Apps Script, Blogger, dan UI Designer"
+    }
+  ]
+}
